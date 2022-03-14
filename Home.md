@@ -3,4 +3,4 @@
 
 [Петухов Даниил](https://github.com/YoBlaz3/Team/wiki/Petuhov)
 
-Лепешинский Егор
+[Лепешинский Егор](https://github.com/YoBlaz3/Team/wiki/Lepeshinskiy)
