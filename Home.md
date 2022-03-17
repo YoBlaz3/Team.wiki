@@ -5,5 +5,4 @@
 
 [Лепешинский Егор](https://github.com/YoBlaz3/Team/wiki/Lepeshinskiy)
 
-## Reports
-[Reports](https://github.com/YoBlaz3/Team/wiki/Reports)
+## [Reports](https://github.com/YoBlaz3/Team/wiki/Reports)
