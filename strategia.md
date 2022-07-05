@@ -1,0 +1,1 @@
+[стратегрия](https://docs.google.com/spreadsheets/d/1NpCisCrOyPxFqt1yFk9IQBg-ALuHmcpzM8sZjyzd3Po/edit#gid=1351625116)
